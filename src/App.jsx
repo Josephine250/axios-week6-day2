@@ -102,13 +102,13 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-stone-100 text-stone-900">
-      <header className="bg-gradient-to-br from-teal-900 via-teal-800 to-emerald-800 px-6 py-12 text-white">
+      <header className="bg-gradient-to-br from-purple-400 via-purple-800 to-purple-400 px-6 py-12 text-white">
         <div className="mx-auto max-w-6xl">
-          <p className="text-sm font-semibold uppercase tracking-widest text-amber-300">Week 6 · Axios</p>
-          <h1 className="mt-2 text-4xl font-extrabold tracking-tight">Product Catalogue</h1>
-          <p className="mt-2 max-w-xl text-teal-100">
+          
+          <h1 className=" flex justify-around mt-2 text-4xl font-times new tracking-tight ">Product Catalogue</h1>
+          {/* <p className="mt-2 max-w-xl text-teal-100">
             Browse, search and filter products. Every request goes through one Axios service layer.
-          </p>
+          </p> */}
         </div>
       </header>
 
